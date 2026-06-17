@@ -1,0 +1,10 @@
+vlib work
+
+vlog rtl/traffic_light_controller.v
+vlog tb/traffic_light_tb.v
+
+vsim traffic_light_tb
+
+add wave *
+
+run -all
